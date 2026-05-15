@@ -1,0 +1,17 @@
+127.0.0.1 - - [15/May/2026:17:26:00 -0500] "GET /cargocpc/index.html HTTP/1.1" 200 124
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:26:48 -0500] "GET /MascotApp/ HTTP/1.1" 200 1147
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:26:48 -0500] "GET /MascotApp/ HTTP/1.1" 200 1147
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:27:04 -0500] "GET /MascotApp/registro.jsp HTTP/1.1" 200 5451
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:27:30 -0500] "GET /MascotApp/login.jsp HTTP/1.1" 200 1147
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:27:42 -0500] "POST /MascotApp/LoginServlet HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:27:59 -0500] "GET /MascotApp/panel/inicio.jsp HTTP/1.1" 200 6950
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:12 -0500] "GET /MascotApp/panel/MascotaServlet?accion=listar HTTP/1.1" 200 11890
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:13 -0500] "GET /MascotApp/imagenes/8a08866e-1e09-48f2-b8e8-7755d65a47f5.jpg HTTP/1.1" 200 1087122
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:13 -0500] "GET /MascotApp/imagenes/345b807e-120a-4e99-a4bd-9ba16c566294.jpg HTTP/1.1" 200 1087122
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:18 -0500] "GET /MascotApp/panel/inicio.jsp HTTP/1.1" 200 6950
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:26 -0500] "GET /MascotApp/panel/ProductoServlet?accion=listar HTTP/1.1" 200 15063
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:26 -0500] "GET /MascotApp/imagenes/66b542cd-ebc7-4e6d-b1c2-37a264e536b6.jpg HTTP/1.1" 200 18500
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:26 -0500] "GET /MascotApp/imagenes/4c3361c4-ee84-48ab-8215-a2c6080a270d.png HTTP/1.1" 200 1976894
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:28:43 -0500] "GET /MascotApp/panel/inicio.jsp HTTP/1.1" 200 6950
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:29:02 -0500] "GET /MascotApp/panel/PerfilServlet HTTP/1.1" 200 9653
+0:0:0:0:0:0:0:1 - - [15/May/2026:17:29:12 -0500] "GET /MascotApp/panel/inicio.jsp HTTP/1.1" 200 6950

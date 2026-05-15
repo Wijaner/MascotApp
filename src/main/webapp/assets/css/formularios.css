@@ -1,0 +1,82 @@
+/* =================== FORMS =================== */
+.form-panel {
+    background: var(--color-card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-card);
+    padding: 30px;
+}
+.form-panel h3 {
+    font-size: 1.1rem; font-weight: 600; margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--color-primary);
+    color: var(--color-text);
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex; flex-direction: column;
+}
+.form-group label {
+    font-weight: 500; color: var(--color-text-light);
+    margin-bottom: 6px; font-size: 0.85rem;
+}
+.form-group input, .form-group select, .form-group textarea {
+    padding: 10px 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    transition: var(--transition);
+    outline: none;
+    background: #fafafa;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--color-primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+}
+.form-group textarea { resize: vertical; min-height: 80px; }
+
+.form-row { display: flex; gap: 16px; }
+.form-row .form-group { flex: 1; }
+
+/* =================== BUTTONS =================== */
+.btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 10px 24px;
+    border: none; border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem; font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: white;
+}
+.btn-primary:hover { box-shadow: 0 6px 20px rgba(108, 92, 231, 0.4); }
+
+.btn-success {
+    background: linear-gradient(135deg, var(--color-success), #00a388);
+    color: white;
+}
+.btn-success:hover { box-shadow: 0 6px 20px rgba(0, 184, 148, 0.4); }
+
+.btn-danger {
+    background: linear-gradient(135deg, var(--color-danger), #c0392b);
+    color: white;
+}
+.btn-danger:hover { box-shadow: 0 6px 20px rgba(214, 48, 49, 0.4); }
+
+.btn-warning {
+    background: linear-gradient(135deg, var(--color-accent), #f0b236);
+    color: var(--color-text);
+}
+
+.btn-sm { padding: 6px 14px; font-size: 0.8rem; border-radius: 8px; }
+.btn-block { width: 100%; }
+.btn-link { background: none; color: var(--color-text-light); font-weight: 400; padding: 0; }
+.btn-link:hover { color: var(--color-primary); transform: none; }

@@ -1,0 +1,20 @@
+/*
+ * MascotApp — Hoja de Estilos Principal
+ * Este archivo importa todos los modulos CSS del sistema.
+ * Cada modulo se puede editar de forma independiente.
+ *
+ * Estructura:
+ *   base.css        → Variables, reset, tipografia, animaciones, responsive
+ *   sidebar.css     → Sidebar lateral, navegacion, layout principal
+ *   cards.css       → Tarjetas del dashboard, tarjetas de contenido, glassmorphism
+ *   formularios.css → Formularios, inputs, botones
+ *   tablas.css      → Tablas de datos
+ *   paginas.css     → Login, registro, badges, alertas, utilidades de layout
+ */
+
+@import url('base.css');
+@import url('sidebar.css');
+@import url('cards.css');
+@import url('formularios.css');
+@import url('tablas.css');
+@import url('paginas.css');

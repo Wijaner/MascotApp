@@ -1,0 +1,128 @@
+/* =================== SIDEBAR =================== */
+.sidebar {
+    position: fixed;
+    left: 0; top: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    background: linear-gradient(180deg, var(--color-bg-dark) 0%, var(--color-bg-medium) 50%, var(--color-bg-light) 100%);
+    color: var(--color-text-white);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    overflow-y: auto;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.3);
+}
+
+.sidebar-header {
+    padding: 30px 20px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--color-glass-border);
+}
+
+.sidebar-logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.sidebar-avatar {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-primary);
+    margin: 15px auto 10px;
+    display: block;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.4);
+}
+
+.sidebar-avatar-placeholder {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    display: flex; align-items: center; justify-content: center;
+    margin: 15px auto 10px;
+    font-size: 2rem; font-weight: 700; color: white;
+}
+
+.sidebar-username {
+    font-size: 1rem; font-weight: 600; margin-bottom: 4px;
+}
+
+.sidebar-role {
+    display: inline-block;
+    padding: 3px 14px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.role-CLIENTE { background: var(--color-success); color: white; }
+.role-VETERINARIO { background: var(--color-info); color: white; }
+.role-ADMINISTRADOR { background: var(--color-danger); color: white; }
+
+.sidebar-nav {
+    flex: 1; padding: 20px 0;
+}
+
+.sidebar-nav a {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 25px;
+    color: var(--color-text-white);
+    text-decoration: none;
+    font-size: 0.9rem; font-weight: 400;
+    transition: var(--transition);
+    border-left: 3px solid transparent;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    background: var(--color-glass);
+    border-left-color: var(--color-primary);
+    color: white;
+}
+
+.sidebar-nav a .nav-icon {
+    font-size: 1.2rem; width: 24px; text-align: center;
+}
+
+.sidebar-nav .nav-separator {
+    height: 1px;
+    background: var(--color-glass-border);
+    margin: 10px 25px;
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid var(--color-glass-border);
+}
+
+.btn-logout {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, var(--color-danger), #e74c3c);
+    color: white;
+    border: none; border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem; font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: var(--transition);
+}
+.btn-logout:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(214, 48, 49, 0.4); }
+
+/* =================== MAIN CONTENT =================== */
+.main-content {
+    margin-left: var(--sidebar-width);
+    padding: 30px 40px;
+    min-height: 100vh;
+}
+
+.page-header { margin-bottom: 30px; }
+.page-header h1 { font-size: 1.8rem; font-weight: 700; color: var(--color-text); }
+.page-header p { color: var(--color-text-light); font-size: 0.95rem; margin-top: 5px; }
