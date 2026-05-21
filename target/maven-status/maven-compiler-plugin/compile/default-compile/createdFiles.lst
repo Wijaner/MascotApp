@@ -18,6 +18,7 @@ com\mascotapp\dao\GenericoDAO.class
 com\mascotapp\controlador\PerfilServlet.class
 com\mascotapp\modelo\Producto.class
 com\mascotapp\modelo\CarritoCompra$ItemCarrito.class
+com\mascotapp\api\MascotaApiServlet.class
 com\mascotapp\controlador\AdopcionServlet.class
 com\mascotapp\config\ConexionBD.class
 com\mascotapp\controlador\ImagenServlet.class

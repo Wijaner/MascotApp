@@ -1,0 +1,12 @@
+127.0.0.1 - - [21/May/2026:18:23:28 -0500] "GET /cargocpc/index.html HTTP/1.1" 200 124
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:24:46 -0500] "GET /MascotApp/api/mascotas?modoPrueba=true HTTP/1.1" 200 350
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:25:33 -0500] "GET /MascotApp/api/mascotas? HTTP/1.1" 401 63
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:27:14 -0500] "POST /MascotApp/LoginServlet HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:27:18 -0500] "GET /MascotApp/login.jsp?error=Contrasena%20o%20usuario%20incorrectos,%20intente%20de%20nuevo HTTP/1.1" 200 1256
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:29:20 -0500] "POST /MascotApp/LoginServlet HTTP/1.1" 200 45
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:31:01 -0500] "GET /MascotApp/api/mascotas HTTP/1.1" 200 402
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:32:13 -0500] "POST /MascotApp/api/mascotas HTTP/1.1" 201 226
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:33:47 -0500] "DELETE /MascotApp/api/mascotas?id=123 HTTP/1.1" 404 54
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:33:59 -0500] "DELETE /MascotApp/api/mascotas?id=3 HTTP/1.1" 403 58
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:34:10 -0500] "DELETE /MascotApp/api/mascotas?id=1 HTTP/1.1" 403 58
+0:0:0:0:0:0:0:1 - - [21/May/2026:18:34:13 -0500] "DELETE /MascotApp/api/mascotas?id=2 HTTP/1.1" 200 64

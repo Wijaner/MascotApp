@@ -1,0 +1,4 @@
+com\mascotapp\seguridad\UtilidadesSeguridadTest.class
+com\mascotapp\e2e\LoginE2ETest.class
+com\mascotapp\dao\ProductoDAOTest.class
+com\mascotapp\dao\UsuarioDAOTest.class

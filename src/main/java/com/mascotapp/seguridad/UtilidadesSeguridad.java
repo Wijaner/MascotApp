@@ -11,7 +11,11 @@ public class UtilidadesSeguridad {
     }
 
     public static boolean verificarContrasena(String contrasenaPlana, String hash) {
-        return BCrypt.checkpw(contrasenaPlana, hash);
+        try {
+            return BCrypt.checkpw(contrasenaPlana, hash);
+        } catch (IllegalArgumentException e) {
+            return false;
+        }
     }
 
     public static String codificarPID(int id) {

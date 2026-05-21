@@ -13,6 +13,16 @@
         <url-pattern>/panel</url-pattern>
     </filter-mapping>
 
+    <servlet>
+        <servlet-name>MascotaApiServlet</servlet-name>
+        <servlet-class>com.mascotapp.api.MascotaApiServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MascotaApiServlet</servlet-name>
+        <url-pattern>/api/mascotas</url-pattern>
+        <url-pattern>/api/mascota</url-pattern>
+    </servlet-mapping>
+
     <welcome-file-list>
         <welcome-file>login.jsp</welcome-file>
     </welcome-file-list>
